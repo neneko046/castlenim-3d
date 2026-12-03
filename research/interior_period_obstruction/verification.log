@@ -1,0 +1,20 @@
+# Fresh verification outputs
+oriented seed unsupported [k] -> { [a, b, c, u, v, w] : false }
+affine proof rechecked 2706 blocks 512 unique SMT queries 6.722 seconds
+templates 117 nonempty blocks 3350 maximum pieces 7
+sha256 of affine/symbolic_table.json before and after export:
+9fb8b0d10829baef0106569212807d8b7edce85ce90143282751091dbee9ce89
+exact periodic support checked 681 representative blocks; face inclusion 36 blocks
+additional boundary exclusions 212 blocks; exceptional corner is G>=2
+boundary representative points checked 8549
+finite boundary-neighborhood inclusion checked 14 blocks, for all k>=9
+new infinite cone verified outside certified boundary and finite neighborhood
+remaining in i>=10 and j>=10 and l=i+j-2 : [k] -> { [i, j, l, r, s, t] : false }
+remaining in i>=10 and j>=10 and l=i+j-1 and (i mod 2=1 or j mod 2=1 or l mod 2=0) : [k] -> { [i, j, l, r, s, t] : false }
+all exclusions verified
+exact remaining uncertainty in shifted half-space verified
+# Geometry checks, not Grundy computations
+9 2 10 paths 3024 distinct candidate edges 45360
+9 4 12 paths 2352 distinct candidate edges 21168
+11 6 12 paths 3465 distinct candidate edges 20790
+9 12 12 paths 1176 distinct candidate edges 3528
