@@ -21,3 +21,5 @@ This is an initial source/notes migration from the conversation, not the complet
 
 ## Latest result
 [Period inheritance and finite-rank boundary implication](period_dynamics/README.md): downward closure of eventual slab periodicity, plus a conditional complement relation for the first period-breaking defect. See the limitations in the linked note.
+
+[Local contradiction certificates](period_local_proofs/README.md): four of the 39 outstanding premises proved for every longitudinal shift in the required progression; period-24 completion extends through slab 14, but actual eventual periodicity remains unresolved.

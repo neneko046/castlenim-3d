@@ -1,0 +1,55 @@
+# Fresh executions
+oriented seed unsupported [k] -> { [a, b, c, u, v, w] : false }
+verified positives 60564 tail reps 30904 additional exclusions 5093 tail 4102
+
+# Direct local proof verification
+excluded (35, 205, 221) steps 10
+excluded (39, 204, 226) steps 8
+excluded (39, 205, 226) steps 8
+excluded (39, 206, 226) steps 36
+excluded (35, 277, 293) steps 10
+excluded (39, 276, 298) steps 8
+excluded (39, 277, 298) steps 8
+excluded (39, 278, 298) steps 36
+excluded (35, 349, 365) steps 10
+excluded (39, 348, 370) steps 8
+excluded (39, 349, 370) steps 8
+excluded (39, 350, 370) steps 36
+excluded (35, 421, 437) steps 10
+excluded (39, 420, 442) steps 8
+excluded (39, 421, 442) steps 8
+excluded (39, 422, 442) steps 36
+PASS 16 infinite arithmetic families; shift by 288 preserves every checked premise
+
+# Width-16 SAT with same fixed inputs as earlier width-15 model
+archived positive units 5446
+extra fixed units 60038
+round 0 changed 20313
+round 1 changed 475
+round 2 changed 92
+round 3 changed 147
+round 4 changed 97
+round 5 changed 55
+round 6 changed 8
+round 7 changed 0
+P=24 width=16 vertices=107664 unknown=17345
+clauses=1021243
+SAT
+period 24 width 16 checked recurrence reps 123600 boundary reps checked independence 14688 recurrence errors [] conflicts 0
+lower data checks 76464
+certified tail positive checks 22792
+# Width-17
+P=24 width=17 vertices=117504 unknown=23417
+clauses=1483567
+UNKNOWN
+timeout
+
+# Universal unit propagation and disagreement tests
+initial R/E0: 44344 360512 unknown 224184
+round 1 changes 0 positives 44344 negatives 360512
+nested exclusions 4256
+round 1 changes 0 positives 44344 negatives 364768
+P=12 round 1 removed 0 surviving points 227704
+P=24 round 1 removed 0 surviving points 219928
+P=48 round 1 removed 0 surviving points 219928
+P=96 round 1 removed 0 surviving points 219928
