@@ -1,0 +1,34 @@
+# Fresh discovery
+done 1824812 sorted
+0 956 27
+1 929 31
+2 898 29
+3 869 24
+4 845 22
+5 823 14
+6 809 6
+7 803 0
+slab 0 unknown 0
+slab 1 unknown 0
+slab 2 unknown 0
+slab 3 unknown 0
+slab 4 unknown 0
+slab 5 unknown 0
+slab 6 unknown 0
+slab 7 unknown 0
+slab 8 unknown 18
+slab 9 unknown 312
+slab 10 unknown 328
+slab 11 unknown 440
+slab 12 unknown 424
+slab 13 unknown 568
+slab 14 unknown 520
+slab 15 unknown 696
+# Independent verification
+seed option checks 2616
+direct DP states 171616 candidate anchor checks 1234
+candidate support option checks 30312
+complete tail core representatives 3968 least eventual block periods [2, 4, 4, 8, 8, 8, 8, 8]
+seam checks 992 PASS
+least y thresholds [0, 5, 10, 17, 16, 18, 24, 26]
+standalone classifier checks 137095 PASS
