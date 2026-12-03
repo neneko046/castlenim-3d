@@ -1,0 +1,24 @@
+# Archived verify24.log
+period 24 width 15 checked recurrence reps 113064 boundary reps checked independence 10536 recurrence errors [] conflicts 0
+lower data checks 76464
+certified tail positive checks 22792
+defect site (38, 208, 229) value 0
+defect site (38, 280, 301) value 0
+defect site (38, 352, 373) value 0
+defect site (38, 424, 445) value 0
+# Archived verify96.log
+period 96 width 15 checked recurrence reps 452256 boundary reps checked independence 42144 recurrence errors [] conflicts 0
+lower data checks 76464
+certified tail positive checks 22792
+defect site (38, 208, 229) value 0
+defect site (38, 280, 301) value 1
+defect site (38, 352, 373) value 1
+defect site (38, 424, 445) value 0
+# Archived exclusions24.log
+model positives 84776 E0 conflicts 0
+test E2 of noncertified positives 9040
+E2 conflicts 0
+# Archived exclusions96.log
+model positives 86974 E0 conflicts 0
+test E2 of noncertified positives 11238
+E2 conflicts 0
