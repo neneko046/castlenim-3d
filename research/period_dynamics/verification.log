@@ -1,0 +1,13 @@
+# Fresh executions in this research turn
+seed: unsupported [k] -> { [a, b, c, u, v, w] : false }
+period 24 width 15 checked recurrence reps 113064 boundary reps checked independence 10536 recurrence errors [] conflicts 0
+period 96 width 15 checked recurrence reps 452256 boundary reps checked independence 42144 recurrence errors [] conflicts 0
+nested certificate: verified positives 60564 tail reps 30904 additional exclusions 5093 tail 4102
+conditional verifier (reduced leaves, no exterior seed):
+Q 0 P 1 queries CacheInfo(hits=149350, misses=11224, maxsize=None, currsize=11224)
+Q 1 P 0 queries CacheInfo(hits=149350, misses=11221, maxsize=None, currsize=11221)
+shift -72 common conflicts 0 Q True
+shift 0 common conflicts 0 Q False
+shift 72 common conflicts 0 Q False
+shift 144 common conflicts 0 Q True
+R E0 E2-only unknown: [0, 207, 11, 39]

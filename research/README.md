@@ -18,3 +18,6 @@ Understand selection of the actual solution by the original nonnegative-octant b
 
 ## Migration status
 This is an initial source/notes migration from the conversation, not the complete historical archive. In particular, the model tables and archived certificate masks required to reproduce the historical periodic experiment have not been imported yet. The original ZIPs remain separate historical artifacts. This repository is intended to be the continuing research workspace.
+
+## Latest result
+[Period inheritance and finite-rank boundary implication](period_dynamics/README.md): downward closure of eventual slab periodicity, plus a conditional complement relation for the first period-breaking defect. See the limitations in the linked note.
