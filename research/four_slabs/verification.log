@@ -1,0 +1,26 @@
+# Fresh executions (each successful batch runs the seed check)
+oriented seed: all k>=1, 235 representative two-move checks PASS
+support slab 0 cumulative 11
+support slab 1 cumulative 45
+support slab 2 cumulative 78
+support slab 3 cumulative 141
+support slab 4 cumulative 185
+support slab 5 cumulative 275
+support slab 6 cumulative 325
+# separate run (timed out after completed slabs 7 and 8; remaining slab run separately)
+support slab 7 cumulative 100
+support slab 8 cumulative 158
+# separate runs
+support slab 9 cumulative 121
+support slab 10 cumulative 62
+support slab 11 cumulative 15
+first four formula identities, k>=9: 684 PASS
+k=1 core representatives 182 support checks 219 PASS
+# Generated direct-move verifier using classify.py rules
+k=2 rank=266 direct=543690 anchors=1443 seed-independent first formula checks=35512 tail positives=515 support=20140 complete=1472 periods=2,4,4,8, cutoffs=0,5,10,17, PASS
+k=3 rank=156 direct=112698 anchors=449 seed-independent first formula checks=18023 tail positives=240 support=21698 complete=5040 periods=4,4,4,4, cutoffs=0,7,15,20, PASS
+k=4 rank=208 direct=262780 anchors=1094 seed-independent first formula checks=42241 tail positives=584 support=95258 complete=12032 periods=4,4,4,4, cutoffs=0,9,20,27, PASS
+k=5 rank=260 direct=508178 anchors=2178 seed-independent first formula checks=81942 tail positives=1160 support=298490 complete=23600 periods=4,4,4,4, cutoffs=0,11,25,34, PASS
+k=6 rank=312 direct=872327 anchors=3814 seed-independent first formula checks=140952 tail positives=2028 support=756534 complete=40896 periods=4,4,4,4, cutoffs=0,13,30,41, PASS
+k=7 rank=364 direct=1378661 anchors=6118 seed-independent first formula checks=223098 tail positives=3248 support=1657426 complete=65072 periods=4,4,4,4, cutoffs=0,15,35,48, PASS
+k=8 rank=416 direct=2050615 anchors=9203 seed-independent first formula checks=332206 tail positives=4880 support=3265040 complete=97280 periods=4,4,4,4, cutoffs=0,17,40,55, PASS
