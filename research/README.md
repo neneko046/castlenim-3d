@@ -27,3 +27,5 @@ This is an initial source/notes migration from the conversation, not the complet
 [Interior uniform-period obstruction](interior_period_obstruction/README.md): every fixed simultaneous pair-translation has infinitely many actual disagreements in the strict triangle, with a quadratic box lower bound. Distinct from the unresolved eventual periods of fixed sorted slabs.
 
 [Complete k=2 classification in slabs 0–7](k2_slabs/README.md): independently certified least eventual periods and earliest cutoffs, with a standalone exact partial classifier and standard-library proof checker. No external archives required.
+
+[Uniform initial slab periods and first-slab formula](uniform_initial_slabs/README.md): exact first-slab formula for every k, minimal periods and earliest cutoffs for slabs 0-3 for k>=2, and geometric explanation of the k<=2 degeneracy.
