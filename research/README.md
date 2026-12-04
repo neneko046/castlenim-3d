@@ -31,3 +31,5 @@ This is an initial source/notes migration from the conversation, not the complet
 [Uniform initial slab periods and first-slab formula](uniform_initial_slabs/README.md): exact first-slab formula for every k, minimal periods and earliest cutoffs for slabs 0-3 for k>=2, and geometric explanation of the k<=2 degeneracy.
 
 [Explicit first four slabs, all k](four_slabs/README.md): table-free formulas, exact integer dilation failures, and an in-repository symbolic certificate (no historical ZIP needed).
+
+[Singular scaling limit and two-scale recurrence](scale_limit/README.md): exact unique rank-one witness family for all k>=3, failure of the ordinary continuum Boolean recurrence, and a lexicographic affine model that restores it in the first three slabs.

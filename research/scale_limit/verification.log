@@ -1,0 +1,10 @@
+# Fresh executions
+unique option identity, all k>=3, checked nonempty target regions 3 expected 1 PASS
+oriented seed: all k>=1, 235 representative two-move checks PASS
+support slab 0 cumulative 11
+support slab 1 cumulative 45
+support slab 2 cumulative 78
+support slab 3 cumulative 141
+first four formula identities, k>=9: 684 PASS
+stable scale smoke tests 2744 PASS
+unique witness example: rank equal at leading order, offset loss 1 PASS
